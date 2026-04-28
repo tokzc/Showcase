@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>视觉设计师 · 赵聪 | 作品集</title>
+    <style>
+        /* 彻底重置内外边距，纯黑背景 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            background: #000000;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #000000;      /* 黑色背景 */
+            display: flex;
+            flex-direction: column;
+            align-items: center;      /* 水平方向完全居中 */
+            justify-content: flex-start;
+            min-height: 100vh;
+            width: 100%;
+            /* 移除任何可能的边距/内边距 */
+            margin: 0;
+            padding: 0;
+            /* 优雅滚动 */
+            overflow-x: auto;
+            overflow-y: auto;
+        }
+
+        /* 
+           核心图片规则：
+           - 保证每张图片宽度不超过 1200px (1200框)
+           - 自适应父容器宽度，但最大严格为 1200px
+           - 高度自动跟随原始比例 (自然高)
+           - 块级元素，消除行内间隙
+           - 居中对齐 (通过父级 align-items:center 实现)
+        */
+        img {
+            display: block;
+            width: auto;               /* 宽度自动, 优先原始宽, 但受 max-width 约束 */
+            max-width: 1200px;        /* 核心限制: 不超过 1200px 框 */
+            height: auto;             /* 自然高度，等比缩放 */
+            margin: 0 auto;           /* 额外保险: 水平居中, 适配老旧情况 */
+            /* 保证没有任何装饰或间距 */
+            border: none;
+            background: transparent;
+            /* 平滑缩放，防止模糊 */
+            image-rendering: auto;
+        }
+
+        /* 可选: 极窄显示屏下保证图片清晰，无需额外边距 */
+        @media (max-width: 1220px) {
+            img {
+                width: 100%;          /* 当视口小于1200时自动填满宽度，依然保持比例 (最大1200) */
+                max-width: 1200px;
+            }
+        }
+
+        /* 针对较大的视口也维持规则: 即使浏览器窗口极大，图片也只宽1200，居中被观赏 */
+        @media (min-width: 1201px) {
+            img {
+                width: auto;
+                max-width: 1200px;
+            }
+        }
+
+        /* 没有任何段落或容器添加额外间距，保证每个作品紧密排列，黑色沉浸背景 */
+        body::-webkit-scrollbar {
+            width: 8px;
+            background: #111;
+        }
+        body::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 
+        原网页共27幅视觉设计作品
+        全部保留原始图片路径与顺序，去除冗余的段落包裹，实现纯图片流布局
+        图片宽度强制限定于1200px框内，高度自动，自然比列，黑色背景全屏居中
+    -->
+
+    <!-- 1/27 主视觉开场 -->
+    <img src="image/Image_001.jpg" alt="视觉设计主视觉 - 赵聪作品 01" />
+    
+    <!-- 2/27 -->
+    <img src="image/Image_002.jpg" alt="视觉设计作品 02" />
+    
+    <!-- 3/27 -->
+    <img src="image/Image_003.jpg" alt="视觉设计作品 03" />
+    
+    <!-- 4/27 -->
+    <img src="image/Image_004.jpg" alt="视觉设计作品 04" />
+    
+    <!-- 5/27 -->
+    <img src="image/Image_005.jpg" alt="视觉设计作品 05" />
+    
+    <!-- 6/27 -->
+    <img src="image/Image_006.jpg" alt="视觉设计作品 06" />
+    
+    <!-- 7/27 -->
+    <img src="image/Image_007.jpg" alt="视觉设计作品 07" />
+    
+    <!-- 8/27 -->
+    <img src="image/Image_008.jpg" alt="视觉设计作品 08" />
+    
+    <!-- 9/27 -->
+    <img src="image/Image_009.jpg" alt="视觉设计作品 09" />
+    
+    <!-- 10/27 -->
+    <img src="image/Image_010.jpg" alt="视觉设计作品 10" />
+    
+    <!-- 11/27 -->
+    <img src="image/Image_011.jpg" alt="视觉设计作品 11" />
+    
+    <!-- 12/27 -->
+    <img src="image/Image_012.jpg" alt="视觉设计作品 12" />
+    
+    <!-- 13/27 -->
+    <img src="image/Image_013.jpg" alt="视觉设计作品 13" />
+    
+    <!-- 14/27 -->
+    <img src="image/Image_014.jpg" alt="视觉设计作品 14" />
+    
+    <!-- 15/27 -->
+    <img src="image/Image_015.jpg" alt="视觉设计作品 15" />
+    
+    <!-- 16/27 -->
+    <img src="image/Image_016.jpg" alt="视觉设计作品 16" />
+    
+    <!-- 17/27 -->
+    <img src="image/Image_017.jpg" alt="视觉设计作品 17" />
+    
+    <!-- 18/27 -->
+    <img src="image/Image_018.jpg" alt="视觉设计作品 18" />
+    
+    <!-- 19/27 -->
+    <img src="image/Image_019.jpg" alt="视觉设计作品 19" />
+    
+    <!-- 20/27 -->
+    <img src="image/Image_020.jpg" alt="视觉设计作品 20" />
+    
+    <!-- 21/27 -->
+    <img src="image/Image_021.jpg" alt="视觉设计作品 21" />
+    
+    <!-- 22/27 -->
+    <img src="image/Image_022.jpg" alt="视觉设计作品 22" />
+    
+    <!-- 23/27 -->
+    <img src="image/Image_023.jpg" alt="视觉设计作品 23" />
+    
+    <!-- 24/27 -->
+    <img src="image/Image_024.jpg" alt="视觉设计作品 24" />
+    
+    <!-- 25/27 -->
+    <img src="image/Image_025.jpg" alt="视觉设计作品 25" />
+    
+    <!-- 26/27 -->
+    <img src="image/Image_026.jpg" alt="视觉设计作品 26" />
+    
+    <!-- 27/27 收官作品 -->
+    <img src="image/Image_027.jpg" alt="视觉设计作品 27" />
+
+</body>
+</html>
